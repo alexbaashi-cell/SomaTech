@@ -1,0 +1,2 @@
+# SomaTech
+Somali AI courses
